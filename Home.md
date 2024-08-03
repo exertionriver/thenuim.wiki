@@ -1,0 +1,18 @@
+# Thenuim: Wonderment Fantasy Immersion Platform
+
+## Purpose
+
+The purpose of this product is to serve as a framework for developing Wonderment Fantasy Immersions. 'Fantasy' is used broadly here to refer to immersions exploring the fantastic--across literary genres, such as fantasy, sci-fi, horror, mystery, and so on--and across immersion styles such as narrative, choose-your-own-adventure, 2d through 3d world navigations, gameplay, and so on.
+
+## Premise
+
+The notion of Wonderment Fantasy is contemplated in the essay "[Wonderment Fantasy: Explore & Discover, Gather the Means](https://exertionriver.wordpress.com/2022/11/26/wonderment-fantasy-explore-discover-gather-the-means/)"
+
+## Guiding Principles
+
+* Thenuim is an open-source framework, free to download and branch in compliance with the MIT Copyleft License.
+* Official releases of Thenuim for use with authorized works will be controlled from a central repository, such as Maven.
+* Authorized works released for Thenuim will aim to comply with the notions of Wonderment Fantasy, promoted above.
+* A Thenuim release does not need to be official and a Thenuim work does not need to be authorized for players to enjoy playing Thenuim works.
+
+
