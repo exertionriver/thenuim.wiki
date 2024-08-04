@@ -14,5 +14,5 @@ The notion of Wonderment Fantasy is contemplated in the essay "[Wonderment Fanta
 * Official releases of Thenuim for use with authorized works will be controlled from a central repository, such as Maven.
 * Authorized works released for Thenuim will aim to comply with the notions of Wonderment Fantasy, promoted above.
 * A Thenuim release does not need to be official and a Thenuim work does not need to be authorized for players to enjoy playing Thenuim works.
-
+* Thenium works should be buildable with simple, open file formats such as JSON, open graphics formats for 2d and 3d assets, and open sound and music formats.
 
